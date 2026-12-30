@@ -13,6 +13,10 @@ namespace Warpstone
     /// <typeparam name="T">The result type of the parsing.</typeparam>
     public sealed class IterativeParseContext<T> : IParseContext<T>, IIterativeParseContext
     {
+#if CSHARP8_OR_GREATER
+        private readonly int z = 42;
+#endif
+
 #if NET9_0_OR_GREATER
         private readonly Lock lck = new();
 #else

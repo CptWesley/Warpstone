@@ -20,6 +20,12 @@
         "resolved": "1.20.0",
         "contentHash": "RJJiUWf3HsKeCMLHtcA8f6pcJpK/6VSK4huHbV6Bngaawg1zoj5H1b4BZNdIgtyx0RrI/ZI7oN5/hDxm1ig7TA=="
       },
+      "GlobalQualificationAnalyzer": {
+        "type": "Direct",
+        "requested": "[1.0.0-preview.1, )",
+        "resolved": "1.0.0-preview.1",
+        "contentHash": "I7wvrUL/FO7ugQ6narVhaNnrXk0j1g0orcXsVbmUcFFoybMNmI71z1OJP3H27qIUHz45vJW2qexzwOFouGuNRg=="
+      },
       "Microsoft.Sbom.Targets": {
         "type": "Direct",
         "requested": "[4.1.13, )",
@@ -69,6 +75,12 @@
         "requested": "[1.20.0, )",
         "resolved": "1.20.0",
         "contentHash": "RJJiUWf3HsKeCMLHtcA8f6pcJpK/6VSK4huHbV6Bngaawg1zoj5H1b4BZNdIgtyx0RrI/ZI7oN5/hDxm1ig7TA=="
+      },
+      "GlobalQualificationAnalyzer": {
+        "type": "Direct",
+        "requested": "[1.0.0-preview.1, )",
+        "resolved": "1.0.0-preview.1",
+        "contentHash": "I7wvrUL/FO7ugQ6narVhaNnrXk0j1g0orcXsVbmUcFFoybMNmI71z1OJP3H27qIUHz45vJW2qexzwOFouGuNRg=="
       },
       "Microsoft.Sbom.Targets": {
         "type": "Direct",
@@ -134,6 +146,12 @@
         "resolved": "1.20.0",
         "contentHash": "RJJiUWf3HsKeCMLHtcA8f6pcJpK/6VSK4huHbV6Bngaawg1zoj5H1b4BZNdIgtyx0RrI/ZI7oN5/hDxm1ig7TA=="
       },
+      "GlobalQualificationAnalyzer": {
+        "type": "Direct",
+        "requested": "[1.0.0-preview.1, )",
+        "resolved": "1.0.0-preview.1",
+        "contentHash": "I7wvrUL/FO7ugQ6narVhaNnrXk0j1g0orcXsVbmUcFFoybMNmI71z1OJP3H27qIUHz45vJW2qexzwOFouGuNRg=="
+      },
       "Microsoft.Sbom.Targets": {
         "type": "Direct",
         "requested": "[4.1.13, )",
@@ -183,6 +201,12 @@
         "requested": "[1.20.0, )",
         "resolved": "1.20.0",
         "contentHash": "RJJiUWf3HsKeCMLHtcA8f6pcJpK/6VSK4huHbV6Bngaawg1zoj5H1b4BZNdIgtyx0RrI/ZI7oN5/hDxm1ig7TA=="
+      },
+      "GlobalQualificationAnalyzer": {
+        "type": "Direct",
+        "requested": "[1.0.0-preview.1, )",
+        "resolved": "1.0.0-preview.1",
+        "contentHash": "I7wvrUL/FO7ugQ6narVhaNnrXk0j1g0orcXsVbmUcFFoybMNmI71z1OJP3H27qIUHz45vJW2qexzwOFouGuNRg=="
       },
       "Microsoft.Sbom.Targets": {
         "type": "Direct",
@@ -234,6 +258,12 @@
         "resolved": "1.20.0",
         "contentHash": "RJJiUWf3HsKeCMLHtcA8f6pcJpK/6VSK4huHbV6Bngaawg1zoj5H1b4BZNdIgtyx0RrI/ZI7oN5/hDxm1ig7TA=="
       },
+      "GlobalQualificationAnalyzer": {
+        "type": "Direct",
+        "requested": "[1.0.0-preview.1, )",
+        "resolved": "1.0.0-preview.1",
+        "contentHash": "I7wvrUL/FO7ugQ6narVhaNnrXk0j1g0orcXsVbmUcFFoybMNmI71z1OJP3H27qIUHz45vJW2qexzwOFouGuNRg=="
+      },
       "Microsoft.Sbom.Targets": {
         "type": "Direct",
         "requested": "[4.1.13, )",
@@ -283,6 +313,12 @@
         "requested": "[1.20.0, )",
         "resolved": "1.20.0",
         "contentHash": "RJJiUWf3HsKeCMLHtcA8f6pcJpK/6VSK4huHbV6Bngaawg1zoj5H1b4BZNdIgtyx0RrI/ZI7oN5/hDxm1ig7TA=="
+      },
+      "GlobalQualificationAnalyzer": {
+        "type": "Direct",
+        "requested": "[1.0.0-preview.1, )",
+        "resolved": "1.0.0-preview.1",
+        "contentHash": "I7wvrUL/FO7ugQ6narVhaNnrXk0j1g0orcXsVbmUcFFoybMNmI71z1OJP3H27qIUHz45vJW2qexzwOFouGuNRg=="
       },
       "Microsoft.Sbom.Targets": {
         "type": "Direct",
@@ -334,6 +370,12 @@
         "resolved": "1.20.0",
         "contentHash": "RJJiUWf3HsKeCMLHtcA8f6pcJpK/6VSK4huHbV6Bngaawg1zoj5H1b4BZNdIgtyx0RrI/ZI7oN5/hDxm1ig7TA=="
       },
+      "GlobalQualificationAnalyzer": {
+        "type": "Direct",
+        "requested": "[1.0.0-preview.1, )",
+        "resolved": "1.0.0-preview.1",
+        "contentHash": "I7wvrUL/FO7ugQ6narVhaNnrXk0j1g0orcXsVbmUcFFoybMNmI71z1OJP3H27qIUHz45vJW2qexzwOFouGuNRg=="
+      },
       "Microsoft.Sbom.Targets": {
         "type": "Direct",
         "requested": "[4.1.13, )",
@@ -384,6 +426,12 @@
         "resolved": "1.20.0",
         "contentHash": "RJJiUWf3HsKeCMLHtcA8f6pcJpK/6VSK4huHbV6Bngaawg1zoj5H1b4BZNdIgtyx0RrI/ZI7oN5/hDxm1ig7TA=="
       },
+      "GlobalQualificationAnalyzer": {
+        "type": "Direct",
+        "requested": "[1.0.0-preview.1, )",
+        "resolved": "1.0.0-preview.1",
+        "contentHash": "I7wvrUL/FO7ugQ6narVhaNnrXk0j1g0orcXsVbmUcFFoybMNmI71z1OJP3H27qIUHz45vJW2qexzwOFouGuNRg=="
+      },
       "Microsoft.Sbom.Targets": {
         "type": "Direct",
         "requested": "[4.1.13, )",
@@ -433,6 +481,12 @@
         "requested": "[1.20.0, )",
         "resolved": "1.20.0",
         "contentHash": "RJJiUWf3HsKeCMLHtcA8f6pcJpK/6VSK4huHbV6Bngaawg1zoj5H1b4BZNdIgtyx0RrI/ZI7oN5/hDxm1ig7TA=="
+      },
+      "GlobalQualificationAnalyzer": {
+        "type": "Direct",
+        "requested": "[1.0.0-preview.1, )",
+        "resolved": "1.0.0-preview.1",
+        "contentHash": "I7wvrUL/FO7ugQ6narVhaNnrXk0j1g0orcXsVbmUcFFoybMNmI71z1OJP3H27qIUHz45vJW2qexzwOFouGuNRg=="
       },
       "Microsoft.Sbom.Targets": {
         "type": "Direct",

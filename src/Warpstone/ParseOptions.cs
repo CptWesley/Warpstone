@@ -3,7 +3,7 @@ namespace Warpstone
     /// <summary>
     /// Options to configure how the parsing should be done.
     /// </summary>
-    public sealed record ParseOptions
+    public sealed class ParseOptions
     {
         /// <summary>
         /// The default <see cref="ParseOptions"/>.

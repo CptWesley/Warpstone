@@ -1,5 +1,13 @@
-<Project Sdk="Microsoft.NET.Sdk">
+﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <Import Project="../package.props" />
+  
+  <PropertyGroup>
+    <LangVersion>9.0</LangVersion>
+  </PropertyGroup>
+  
+  <ItemGroup>
+    <PackageReference Include="GlobalQualificationAnalyzer" PrivateAssets="all" />
+  </ItemGroup>
 
 </Project>
